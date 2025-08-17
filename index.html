@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Streeme Pro</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="./assets/logo.svg">
+</head>
+<body class="theme-dark">
+  <header class="topbar">
+    <div class="left">
+      <a href="/index.html" class="brand">
+        <img src="./assets/logo.svg" alt="" />
+        <span>Streeme</span>
+      </a>
+    </div>
+    <div class="center">
+      <form id="searchForm">
+        <input id="searchInput" type="search" placeholder="Search" aria-label="Search">
+        <button class="search-btn" aria-label="Search">Search</button>
+      </form>
+    </div>
+    <div class="right">
+      <a href="/upload.html" class="pill">Upload</a>
+      <div class="avatar" id="userBadge" title="You"><span>Y</span></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="chips">
+      <button class="chip active" data-tag="">All</button>
+      <button class="chip" data-tag="Open Movie">Open Movies</button>
+      <button class="chip" data-tag="Space">Space</button>
+      <button class="chip" data-tag="Education">Education</button>
+      <button class="chip" data-tag="CGI">CGI</button>
+    </section>
+
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

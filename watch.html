@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Watch • Streeme Pro</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="./assets/logo.svg">
+</head>
+<body class="theme-dark">
+  <header class="topbar">
+    <div class="left">
+      <a href="/index.html" class="brand">
+        <img src="./assets/logo.svg" alt="" />
+        <span>Streeme</span>
+      </a>
+    </div>
+    <div class="center">
+      <form action="/index.html">
+        <input type="search" name="q" placeholder="Search">
+        <button class="search-btn" aria-label="Search">Search</button>
+      </form>
+    </div>
+    <div class="right">
+      <a href="/upload.html" class="pill">Upload</a>
+      <div class="avatar"><span>Y</span></div>
+    </div>
+  </header>
+
+  <main class="watch">
+    <div class="player-col">
+      <div class="player-wrap">
+        <video id="player" controls playsinline></video>
+      </div>
+      <h1 id="videoTitle" class="title"></h1>
+      <div class="meta">
+        <div class="channel">
+          <div class="avatar small"> <span>✓</span> </div>
+          <div>
+            <div id="channelName" class="channel-name">Channel</div>
+            <div id="stats" class="muted">0 views • just now</div>
+          </div>
+          <button id="subBtn" class="btn">Subscribe</button>
+        </div>
+        <div class="actions">
+          <button id="likeBtn" class="pill">👍 <span id="likeCount">0</span></button>
+          <button id="dislikeBtn" class="pill">👎 <span id="dislikeCount">0</span></button>
+          <button id="shareBtn" class="pill">Share</button>
+          <a id="downloadBtn" class="pill" href="#" download>Download</a>
+          <button id="moreBtn" class="pill">…</button>
+        </div>
+      </div>
+
+      <div id="description" class="desc"></div>
+
+      <section class="comments">
+        <h3>Comments</h3>
+        <form id="commentForm" class="comment-form">
+          <input id="commentInput" placeholder="Add a comment…" />
+          <button class="pill" type="submit">Post</button>
+        </form>
+        <div id="commentsList"></div>
+      </section>
+    </div>
+
+    <aside class="side">
+      <div id="upnext" class="upnext"></div>
+    </aside>
+  </main>
+
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/watch.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Big Buck Bunny (480p)",
+    "channel": "Blender Foundation",
+    "description": "Open movie short by Blender Foundation (CC BY 3.0).",
+    "tags": [
+      "Open Movie",
+      "CGI"
+    ],
+    "videoUrl": "https://archive.org/download/big-buck-bunny-1440p-60-fps-vp-8/Big%20Buck%20Bunny%20480p%2030FPS.mp4",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Big_buck_bunny_poster_big.jpg",
+    "createdAt": "2008-05-30T00:00:00.000Z"
+  },
+  {
+    "title": "Sintel (2048 stereo)",
+    "channel": "Blender Foundation",
+    "description": "Sintel, Blender Open Movie (CC BY 3.0).",
+    "tags": [
+      "Open Movie",
+      "CGI"
+    ],
+    "videoUrl": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sintel_poster.jpg",
+    "createdAt": "2010-09-27T00:00:00.000Z"
+  },
+  {
+    "title": "Tears of Steel (1080p)",
+    "channel": "Blender Foundation",
+    "description": "Live-action/CGI Open Movie (CC BY 3.0).",
+    "tags": [
+      "Open Movie",
+      "CGI"
+    ],
+    "videoUrl": "https://archive.org/download/Tears-of-Steel/tears_of_steel_1080p.mp4",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tears_of_Steel_frame_08_4a.jpg",
+    "createdAt": "2012-09-26T00:00:00.000Z"
+  },
+  {
+    "title": "Elephants Dream (1024)",
+    "channel": "Blender Foundation",
+    "description": "First Blender Open Movie (CC BY 2.5).",
+    "tags": [
+      "Open Movie",
+      "CGI"
+    ],
+    "videoUrl": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Elephants_Dream_%282006%29.webm.jpg",
+    "createdAt": "2006-03-24T00:00:00.000Z"
+  },
+  {
+    "title": "NASA: ISS Earth Observations (720p)",
+    "channel": "NASA Johnson",
+    "description": "ISS Crew Earth Observations from NASA SVS (public domain).",
+    "tags": [
+      "Space",
+      "Education"
+    ],
+    "videoUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a0030771/ISS_Crew_Earth_Observations_720p.mp4",
+    "thumbUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a0030771/earth_obs_00720_searchweb.png",
+    "createdAt": "2016-04-29T00:00:00.000Z"
+  }
+]
